@@ -1,0 +1,7 @@
+p 0.8301234567901237
+quadrature 26 per half-axis: block error 3.66e-15
+quadrature 48 per half-axis: block error 2.16e-14
+cutoff 7 distance 0.16483445142461
+cutoff 9 distance 0.16483445143336
+cutoff 13 distance 0.16483445143336
+PASS: phase grid, cutoff diagnostic, tighter-distance and nonpositive controls

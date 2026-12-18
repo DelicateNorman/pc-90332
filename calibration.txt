@@ -1,0 +1,6 @@
+[PASS] Target TMSV & exact trace-distance embedding: r=0.549306 (tanh r=0.5), ||rho_18^{T_A}||_1=2.99998856 (exact 2.99998856, lim e^(2r)=3.000000), tail J=14 err=3.05175781e-05
+[PASS] Exact Fock BS-tree (m=2,4) & pumping-Gaussifier (m=3,5) match Eq.(3)-(4) (<1e-14); lam=0.5, m=4: Z_4=1.28738785, p_4=0.52731406, eps_4=0.10366376
+[PASS] Asymptotics (lam=0.5, m=16..1024): p_m*(1-lam^2)*(1+lam^2)^m -> 0.999784, m*eps_m -> 0.626876 (analytic Theta(1/m) coeff 0.628539)
+[PASS] Heterodyne-disk trade-off (lam=0.5, m0=2): R=0.2 gives p=1.245454e-03, eps=0.164935 (vs vacuum eps=0.164921); R=1.0 gives p=0.335908, eps=0.171392; q=5000 Gaussian-feedforward blocks yield p_mux=0.998033 >> single-tree 10^(-969.0)
+[PASS] Narrowed instance (lam=0.5, m=2, r=atanh(0.5), eps_2=0.16492142): BESP03 p_2=0.8100 (81/100) <= P_G^(2) <= U_PPT=1.0000 (||phi_{0.5,2}^TA||_1=2.086420 < ||phi_{0.5}^TA||_1^2=3.24); attenuation (lam=0.6->0.4: t=0.81650, p=0.852941, eps=0.160000<0.224290); PPT (r=atanh(0.7), eps=0.05): P_G^(1)<=0.20456, P_G^(2)<=0.57276 (K=11); GC02 no-go: 3.07919>2.33333
+[PASS] Candidate JSON validator self-tests (2 positive, 3 negative controls) in 0.058s.

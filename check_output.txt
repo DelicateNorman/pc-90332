@@ -1,0 +1,10 @@
+Rayleigh quotient [16483445049878, 16483445049879] e-14
+Squared local tail sum x 2: [12, 13] e-14
+Cost [99999916373260, 99999916373261] e-14 tail norm bound [1525878906, 1525878907] e-14
+reverse sign
+Rayleigh quotient [16638239311653, 16638239311654] e-14
+omit product phase
+Rayleigh quotient [16717631537208, 16717631537209] e-14
+PASS: p = 1681/2025 ; 0.164834 < distance < 0.164835 < sqrt(47/1728)
+[PASS] Valid normalized state tau (min_eig=-8.453e-22), exact (1/2)||tau - psi_r||_1 = 0.16483445 <= eps=0.16492142, p=0.83012346
+[PASS] PPT negativity consistency holds: 0.88690971 <= 2.24000000
